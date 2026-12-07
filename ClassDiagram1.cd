@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="cSharp3.Form1">
+    <Position X="1.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAoABAACAAUDAAIViBAAAqAkACAAACEEABBAAlAEA=</HashCode>
+      <FileName>Form1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="cSharp3.RealNumber">
+    <Position X="3.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAAAAAQEYAUAAAAAAAAAACAAAAAgAQAAABA=</HashCode>
+      <FileName>RealNumber.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="cSharp3.Vec">
+    <Position X="7" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAEAAAQAAAAABAAAAAAAAAAAQAAABA=</HashCode>
+      <FileName>Vec.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="cSharp3.Matrix">
+    <Position X="5.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAAAEAEAARAAKAAACCAAAAAAAAAAQAAABA=</HashCode>
+      <FileName>Matrix.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="cSharp3.ComplexNumber">
+    <Position X="5.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAEYAWAAAAAAAAAAAAAAAAEAQAAABA=</HashCode>
+      <FileName>ComplexNumber.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="cSharp3.ComplexVector">
+    <Position X="9.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAgAAAAABAECAAAAJQAAAAQAAAEAAAAAQAAEBA=</HashCode>
+      <FileName>ComplexVector.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="cSharp3.ComplexVectorEnumerator">
+    <Position X="9.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABCAABAAAAACAAAAAAAAAAAAAoAAAgAAAAAA=</HashCode>
+      <FileName>ComplexVectorEnumerator.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
